@@ -1,10 +1,10 @@
 {
-  "acknowledged_at": "2026-12-20T13:48:09.296376Z",
-  "batch_id": "3157ced724be8e0f1844",
-  "last_sequence": 143,
+  "acknowledged_at": "2026-12-20T18:07:21.818015Z",
+  "batch_id": "cc598d285124316d9246",
+  "last_sequence": 145,
   "schema": "janus.beetle.inbox_ack.v1",
   "scientific_authority_delta": 0,
-  "sha256": "52d852d90b1a25a01f669e1c91aa3c2682d77b744c5962919f84a3cc6b92c24a",
+  "sha256": "4604c5db5cf63a044bff982fe697870a4a5137d9b1fe8f8ad55eb4a9166cb719",
   "status": "INBOX_DURABLE_UNVERIFIED__NOT_RUNTIME_CONSUMPTION",
   "target_repository": "Hawkar-usls/tranception"
 }
